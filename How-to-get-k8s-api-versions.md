@@ -8,6 +8,8 @@
 1. Enable k8s
     - Right click `Docker for Windows` > `Settings` > `Kubernetes`
       - check `Enable kubernetes`
+1. Uninstall Virtual Box, If it is installed
+    - reference: https://stackoverflow.com/a/39989990
 
 # Get api version
 
