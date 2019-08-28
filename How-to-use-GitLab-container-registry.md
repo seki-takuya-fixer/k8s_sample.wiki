@@ -1,39 +1,39 @@
 # Create project
 
 1. Create a project
-   ![Create a project](./images/gitlab_create_project.png)
-   ![Create a project](./images/gitlab_create_project2.png)
+   [![gitlab_create_project.png](./images/gitlab_create_project.png)](./images/gitlab_create_project.png)
+   [![gitlab_create_project2.png](./images/gitlab_create_project2.png)](./images/gitlab_create_project2.png)
 
 # Copy container registry push command
 
 1. `packages` > `Container Registry`
-   ![Create a project](./images/gitlab_container_registry.png)
+   [![gitlab_container_registry.png](./images/gitlab_container_registry.png)](./images/gitlab_container_registry.png)
 
 1. Copy container registry push command
-   ![Create a project](./images/gitlab_container_registry2.png)
+   [![gitlab_container_registry2.png](./images/gitlab_container_registry2.png)](./images/gitlab_container_registry2.png)
 
 # Generate Access Tokens
 
 1. `Settings`
-   ![Create a project](./images/gitlab_token.png)
+   [![gitlab_token.png](./images/gitlab_token.png)](./images/gitlab_token.png)
 
 1. `Access Tokens`
-   ![Create a project](./images/gitlab_token2.png)
+   [![gitlab_token2.png](./images/gitlab_token2.png)](./images/gitlab_token2.png)
 
 1. Generate Access Token for docker push
-   ![Create a project](./images/gitlab_token3.png)
+   [![gitlab_token3.png](./images/gitlab_token3.png)](./images/gitlab_token3.png)\_
 
 1. Copy Access Token
-   ![Create a project](./images/gitlab_token4.png)
+   [![gitlab_token4.png](./images/gitlab_token4.png)](./images/gitlab_token4.png)
 
 1. Generate Access Token for docker pull
-   ![Create a project](./images/gitlab_token5.png)
+   [![gitlab_token5.png](./images/gitlab_token5.png)](./images/gitlab_token5.png)
 
 1. Copy Access Token
-   ![Create a project](./images/gitlab_token6.png)
+   [![gitlab_token6.png](./images/gitlab_token6.png)](./images/gitlab_token6.png)
 
 1. Copy User Name
-   ![Create a project](./images/gitlab_token7.png)
+   [![gitlab_token7.png](./images/gitlab_token7.png)](./images/gitlab_token7.png)
 
 # Docker push
 
@@ -54,3 +54,6 @@
    ```bat
    > docker push {GitLab container registry(ex. registry.gitlab.com/seki-takuya-fixer/k8s-sample)}
    ```
+
+1. k8s set context
+   TBD
